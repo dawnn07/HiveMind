@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pydantic-settings
+python-dotenv
+httpx
+
+# v2 additions
+langgraph>=0.1.5
+langchain-core>=0.1.52
+crewai>=0.28.0
+langchain-openai>=0.1.0
+openai>=1.25.0
+
+# testing
+pytest
+pytest-asyncio
